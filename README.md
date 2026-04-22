@@ -25,3 +25,6 @@ How to Run:
 2. Run the executable
 3. Enter array size and elements
 4. Choose a sorting algorithm from the menu
+
+# Chnages
+ make some changes
